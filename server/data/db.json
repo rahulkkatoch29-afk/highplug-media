@@ -1,0 +1,208 @@
+{
+  "stats": {
+    "totalClipsShipped": 18434,
+    "organicViewsMillions": 142.6,
+    "activeIndianPods": 38,
+    "musicVideosPushed": 94,
+    "localBrandsScaled": 62
+  },
+  "testimonials": [
+    {
+      "id": "t1",
+      "name": "Kabir \"K-Vibe\" Malhotra",
+      "role": "Indie Hip-Hop Artist",
+      "handle": "@kvibemumbai",
+      "city": "Andheri West, Mumbai",
+      "category": "Music & Labels",
+      "metric": "6.4M Organic Reel Views",
+      "quote": "Before HIGHPLUG Media, our music videos died after day three. Their clipping pods chopped our hook into 45 Hinglish street-reaction edits across Mumbai and Delhi meme pages—our track hit Spotify Viral 50 India without burning ₹1 on Meta ads.",
+      "rating": 5,
+      "fireCount": 148,
+      "verified": true,
+      "createdAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "t2",
+      "name": "Ananya Nair",
+      "role": "Founder, Filter Kaapi & Co.",
+      "handle": "@filterkaapi.blr",
+      "city": "Indiranagar, Bengaluru",
+      "category": "Local Business",
+      "metric": "3.8x Weekend Walk-ins",
+      "quote": "We are a neighbourhood specialty coffee bar, not a corporate chain. HIGHPLUG shot vertical reels that felt like Bandra-meets-Indiranagar energy. Our 100 Feet Road outlet had a waiting queue every Saturday morning within five weeks.",
+      "rating": 5,
+      "fireCount": 112,
+      "verified": true,
+      "createdAt": "2026-11-29T14:15:00.000Z"
+    },
+    {
+      "id": "t3",
+      "name": "Rohan Deshmukh",
+      "role": "Tech & Culture Podcaster",
+      "handle": "@rohandeshmukh.in",
+      "city": "Koregaon Park, Pune",
+      "category": "Creators",
+      "metric": "+210K Subs in 90 Days",
+      "quote": "I only sit in front of the mic for two hours a week. HIGHPLUG Media handles my entire YouTube Shorts, Instagram Reels, kinetic Hinglish captions, and comment community. Every episode now spins off 25 high-retention clips automatically.",
+      "rating": 5,
+      "fireCount": 96,
+      "verified": true,
+      "createdAt": "2026-12-04T09:00:00.000Z"
+    },
+    {
+      "id": "t4",
+      "name": "Meera Kapoor",
+      "role": "Co-Founder, Zari & Clay Studio",
+      "handle": "@zariandclay",
+      "city": "C-Scheme, Jaipur",
+      "category": "D2C Brands",
+      "metric": "₹28L Organic Drop Revenue",
+      "quote": "Most agencies pitch boring studio templates. HIGHPLUG built a founder-led storytelling grid plus micro-creator seeding across Tier-1 and Tier-2 cities. Our festive handloom drop sold out organically in 48 hours.",
+      "rating": 5,
+      "fireCount": 84,
+      "verified": true,
+      "createdAt": "2026-12-10T16:45:00.000Z"
+    },
+    {
+      "id": "t5",
+      "name": "Harpreet Singh Gill",
+      "role": "Owner, Chawla Smash House",
+      "handle": "@chawlasmash",
+      "city": "Sector 17, Chandigarh",
+      "category": "Local Business",
+      "metric": "1.9M Local Reels Reach",
+      "quote": "They turned our midnight burger grill into a Chandigarh cult staple. From regional Punjabi audio hooks to hyper-local creator collabs, HIGHPLUG speaks the exact internet language of Indian Gen-Z.",
+      "rating": 5,
+      "fireCount": 73,
+      "verified": true,
+      "createdAt": "2026-12-15T12:20:00.000Z"
+    },
+    {
+      "id": "t6",
+      "name": "Zoya Merchant",
+      "role": "Fashion & Music Culture Creator",
+      "handle": "@zoyamerchant",
+      "city": "Bandra, Mumbai",
+      "category": "Creators",
+      "metric": "4.1x Brand Deal Inbound",
+      "quote": "HIGHPLUG took over my daily publishing cadence, visual hooks, and DM/collab pipeline while keeping my voice 100% raw. It feels like having an entire creative basement team in Mumbai on speed dial.",
+      "rating": 5,
+      "fireCount": 91,
+      "verified": true,
+      "createdAt": "2026-12-21T18:10:00.000Z"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "c1",
+      "title": "Raat Ki Gali — Music Video Clipping Swarm",
+      "client": "K-Vibe × Gully Frequency Records",
+      "city": "Mumbai • Delhi NCR",
+      "category": "Music Video Marketing",
+      "image": "/images/music-shoot.jpg",
+      "summary": "Sliced one 3-minute Hindi/English hip-hop music video into 64 micro-hooks, lyric kinetic edits, and creator POV challenges across 22 Indian music & meme clipping pages.",
+      "results": [
+        {
+          "label": "Organic Views",
+          "value": "6.4M"
+        },
+        {
+          "label": "Reel Uses",
+          "value": "14.2K"
+        },
+        {
+          "label": "Ad Spend",
+          "value": "₹0"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Creator Podcast & Daily Social Takeover",
+      "client": "Rohan Deshmukh Studio",
+      "city": "Pune • Bengaluru",
+      "category": "Creator Management",
+      "image": "/images/creator-studio.jpg",
+      "summary": "Full-stack social presence management: scripting cold opens, Hinglish kinetic subtitles, thumbnail A/B loops, and automated multi-platform clipping distribution.",
+      "results": [
+        {
+          "label": "Avg Retention",
+          "value": "78%"
+        },
+        {
+          "label": "New Followers",
+          "value": "+210K"
+        },
+        {
+          "label": "Clips / Month",
+          "value": "90"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "Filter Kaapi & Co. — Hyperlocal Reel Engine",
+      "client": "Filter Kaapi & Co.",
+      "city": "Indiranagar, Bengaluru",
+      "category": "Local Business Growth",
+      "image": "/images/local-cafe.jpg",
+      "summary": "Turned daily espresso & filter coffee pours into tactile ASMR reels and neighbourhood creator stories that drove measurable offline weekend footfall.",
+      "results": [
+        {
+          "label": "Local Reach",
+          "value": "2.3M"
+        },
+        {
+          "label": "Walk-in Lift",
+          "value": "3.8x"
+        },
+        {
+          "label": "Saves Rate",
+          "value": "9.4%"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "title": "HIGHPLUG War Room — 24/7 Culture Editing Pod",
+      "client": "Multi-Brand Organic Collective",
+      "city": "Pan-India Network",
+      "category": "Organic Distribution",
+      "image": "/images/agency-team.jpg",
+      "summary": "Dedicated Mumbai & Bengaluru editors tracking Indian audio trends in real time—turning cultural moments into branded clips within 4 hours.",
+      "results": [
+        {
+          "label": "Turnaround",
+          "value": "4 hrs"
+        },
+        {
+          "label": "Active Pods",
+          "value": "38"
+        },
+        {
+          "label": "Total Views",
+          "value": "142M+"
+        }
+      ]
+    }
+  ],
+  "inquiries": [
+    {
+      "ticketId": "HP-2026-4108",
+      "name": "Siddharth Rao",
+      "brandOrHandle": "@siddharthbeats",
+      "city": "Mumbai",
+      "focus": "Music Video Clipping",
+      "createdAt": "2026-12-29T07:15:00.000Z"
+    },
+    {
+      "ticketId": "HP-2026-4109",
+      "name": "Nandini Verma",
+      "brandOrHandle": "Masala & Looms",
+      "city": "Jaipur",
+      "focus": "Social Media Management",
+      "createdAt": "2026-12-29T08:40:00.000Z"
+    }
+  ],
+  "simulationsCount": 326
+}
